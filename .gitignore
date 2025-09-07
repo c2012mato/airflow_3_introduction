@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Airflow logs
+logs/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Ignore local packages and dependencies
+my-sdk/*.egg-info/
+my-sdk/__pycache__/
+my-sdk/.venv/
+my-sdk/env/
+my-sdk/venv/
+
+# Ignore other package folders if present
+plugins/*.egg-info/
+plugins/__pycache__/
+plugins/.venv/
+plugins/env/
+plugins/venv/
